@@ -1,0 +1,14 @@
+# Auto-detect text files and normalize them to LF in the repository.
+# With core.autocrlf=true on Windows, working-tree files stay CRLF while
+# the repo stores LF — git compares them normalized, so no false "modified".
+* text=auto
+
+# Binary assets — never normalize.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

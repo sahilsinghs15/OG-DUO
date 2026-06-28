@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolvePackageJsonExports": false,
+    "rootDir": "..",
+    "noEmit": false,
+    "types": ["node", "jest"]
+  },
+  "include": ["**/*.ts", "../src/**/*.ts"]
+}
