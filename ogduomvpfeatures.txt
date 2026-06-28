@@ -1,0 +1,16 @@
+
+OG DUO MVP Features :-
+
+Duo Core Spaces: A dedicated split-screen interaction interface built exclusively for pairs of friends, anchoring the relationship-centric model.
+
+YouTube Lounge (Co-Watching): Legal, real-time synchronized video watching powered by the official YouTube iFrame Player API, synchronizing player states (play, pause, seek) over WebSockets with zero server bandwidth cost.
+
+Spark Chat: Transient, ephemeral chat streams within shared sessions that exist only in memory/WebSockets and auto-delete immediately upon closing to minimize database storage overhead.
+
+Duo Beacons: An interaction-gated growth mechanic limited to a strict maximum of 5 contextual pings per user per day to act as anti-spam and drive daily active retention.
+
+Synergy Streak Widget: A visual, time-decayed relationship score reflecting real-time engagement and dropping automatically if no interaction occurs within 24 hours.
+
+Audio Orbit (Spotify & Apple Music Hybrid Link): A legally compliant music co-listening experience utilizing open-source metadata mapping (Odesli/Songlink) and native app deep-linking (spotify:track:id / Apple Universal Links) to sync listening sessions across different streaming platforms without proxying raw audio data.
+
+Aggregated Duo Leaderboards: High-performance Daily and Weekly leaderboards ranking total cumulative relationship synergy points rather than individual profiles. The system features an automated 5:00 AM IST daily flush that backs up only the top 100 pairs into lightweight historical snapshots (leaderboard_snapshots) and completely wipes out all raw intra-day database logs to maintain a zero-cost infrastructure footprint.
